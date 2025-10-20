@@ -1,0 +1,5 @@
+{
+  "name": "Gait Analysis Insole Feedback Platform",
+  "description": "A platform for students of a gait analysis insole workshop to submit their case reports and feedback on the analysis application.",
+  "requestFramePermissions": []
+}
